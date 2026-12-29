@@ -44,7 +44,7 @@ test('están todos los id que usan los módulos, sin repetidos', () => {
 test('módulos en orden: los del diseño 3.0 antes que los de siempre; la escena (BL-091) al final', () => {
   assert.deepEqual(scripts(html), [
     'js/kit.js', 'js/header.js', 'js/widgets-ui.js', 'js/editor.js',
-    'js/data.js', 'js/widgets.js', 'js/drag-drop.js', 'js/modal.js', 'js/app.js', 'js/shiruvana.js', 'js/ui.js', 'js/escena.js'
+    'js/data.js', 'js/iconos-red.js', 'js/widgets.js', 'js/drag-drop.js', 'js/modal.js', 'js/app.js', 'js/shiruvana.js', 'js/ui.js', 'js/escena.js'
   ]);
   const css = [...html.matchAll(/<link rel="stylesheet" href="([^"?]+)/g)].map(m => m[1]);
   assert.deepEqual(css, ['css/styles.css', 'css/themes/gato.css', 'css/kit.css', 'css/header.css', 'css/cards.css', 'css/widgets.css', 'css/editor.css', 'css/escena.css', 'css/pablo.css', 'css/universo.css']);
